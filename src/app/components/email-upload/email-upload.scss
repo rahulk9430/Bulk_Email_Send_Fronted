@@ -1,0 +1,80 @@
+.container {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+mat-card {
+  width: 500px;
+  padding: 20px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.title {
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.full-width {
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+.file-upload {
+  margin: 15px 0;
+  text-align: left;
+}
+
+button {
+  margin-top: 20px;
+  width: 100%;
+}
+
+.response {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  font-weight: bold;
+  color: #333;
+
+  mat-icon {
+    margin-right: 8px;
+  }
+}
+
+
+.upload-card {
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.full-width {
+  width: 100%;
+}
+
+.file-inputs {
+  margin: 10px 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.message {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.success {
+  color: green;
+}
+
+.error {
+  color: red;
+}
+
+
+

@@ -1,0 +1,30 @@
+<mat-card class="upload-card">
+  <h2>Email Sender</h2>
+
+  <mat-form-field appearance="outline" class="full-width">
+    <mat-label>Subject</mat-label>
+    <input matInput [(ngModel)]="subject" placeholder="Enter subject" />
+  </mat-form-field>
+
+  <div class="file-inputs">
+    <button mat-raised-button color="primary" (click)="excelInput.click()">
+      <mat-icon>upload_file</mat-icon> Upload Excel
+    </button>
+    <input type="file" hidden (change)="onExcelSelected($event)" #excelInput />
+    <span *ngIf="excelFile">{{ excelFile.name }}</span>
+  </div>
+
+  <div class="file-inputs">
+    <button mat-raised-button color="accent" (click)="wordInput.click()">
+      <mat-icon>upload_file</mat-icon> Upload Word
+    </button>
+    <input type="file" hidden (change)="onWordSelected($event)" #wordInput />
+    <span *ngIf="wordFile">{{ wordFile.name }}</span>
+  </div>
+
+  <button mat-raised-button color="primary" (click)="onSubmit()" [disabled]="loading">
+    <mat-icon *ngIf="!loading">send</mat-icon>
+    <span *ngIf="!loading">Send Emails</span>
+    <span *ngIf="loading">Sending...</span>
+  </button>
+</mat-card>
